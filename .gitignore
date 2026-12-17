@@ -136,3 +136,25 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ---------------------------------------------------------------
+# KabelFixer: tambahan khusus project ini
+# ---------------------------------------------------------------
+# Plastic SCM (project ini memakai Plastic)
+.plastic/
+
+# IDE
+.vscode/
+.idea/
+
+# File sesi / sementara
+heu_session.txt
+*.private
+*.private.meta
+*.private.[0-9]*
+*.private.[0-9]*.meta
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
